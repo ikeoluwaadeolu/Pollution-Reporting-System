@@ -1,0 +1,11 @@
+[project]
+name = "pollution"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.reporting-system]
+path = "contracts/reporting-system.clar"
+depends_on = []
